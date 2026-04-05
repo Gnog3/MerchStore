@@ -1,0 +1,23 @@
+meta {
+  name: Authenticate
+  type: http
+  seq: 1
+}
+
+post {
+  url: https://localhost:7057/api/auth
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "username": "user2",
+    "password": "mystrongpassword2"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

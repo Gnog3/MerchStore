@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{242AFB8F-ACD7-4BE4-A2C5-E52D2F000592}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerchStore.API", "MerchStore.API\MerchStore.API.csproj", "{F6B35F91-B627-4631-A545-8B788981B12B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerchStore.Domain", "MerchStore.Domain\MerchStore.Domain.csproj", "{220319FA-E9E8-4040-A995-475DD6D32EA6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerchStore.Infrastructure", "MerchStore.Infrastructure\MerchStore.Infrastructure.csproj", "{269D8559-F0F0-4EF2-9BC4-CFD57FA747D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerchStore.Application", "MerchStore.Application\MerchStore.Application.csproj", "{8E6ED791-38D0-40F7-B599-243DF6139838}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{EBBFA855-C9D9-430E-A329-829AF3B44061}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerchStore.Tests.Unit", "MerchStore.Tests.Unit\MerchStore.Tests.Unit.csproj", "{45AA77CA-FD3E-4F74-8000-7076254DA853}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerchStore.Tests.Integration", "MerchStore.Tests.Integration\MerchStore.Tests.Integration.csproj", "{4998FA27-BC95-4315-BC1B-06B2680ABAAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F6B35F91-B627-4631-A545-8B788981B12B} = {242AFB8F-ACD7-4BE4-A2C5-E52D2F000592}
+		{220319FA-E9E8-4040-A995-475DD6D32EA6} = {242AFB8F-ACD7-4BE4-A2C5-E52D2F000592}
+		{269D8559-F0F0-4EF2-9BC4-CFD57FA747D9} = {242AFB8F-ACD7-4BE4-A2C5-E52D2F000592}
+		{8E6ED791-38D0-40F7-B599-243DF6139838} = {242AFB8F-ACD7-4BE4-A2C5-E52D2F000592}
+		{45AA77CA-FD3E-4F74-8000-7076254DA853} = {EBBFA855-C9D9-430E-A329-829AF3B44061}
+		{4998FA27-BC95-4315-BC1B-06B2680ABAAC} = {EBBFA855-C9D9-430E-A329-829AF3B44061}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F6B35F91-B627-4631-A545-8B788981B12B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6B35F91-B627-4631-A545-8B788981B12B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6B35F91-B627-4631-A545-8B788981B12B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6B35F91-B627-4631-A545-8B788981B12B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{220319FA-E9E8-4040-A995-475DD6D32EA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{220319FA-E9E8-4040-A995-475DD6D32EA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{220319FA-E9E8-4040-A995-475DD6D32EA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{220319FA-E9E8-4040-A995-475DD6D32EA6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{269D8559-F0F0-4EF2-9BC4-CFD57FA747D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{269D8559-F0F0-4EF2-9BC4-CFD57FA747D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{269D8559-F0F0-4EF2-9BC4-CFD57FA747D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{269D8559-F0F0-4EF2-9BC4-CFD57FA747D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E6ED791-38D0-40F7-B599-243DF6139838}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E6ED791-38D0-40F7-B599-243DF6139838}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E6ED791-38D0-40F7-B599-243DF6139838}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E6ED791-38D0-40F7-B599-243DF6139838}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45AA77CA-FD3E-4F74-8000-7076254DA853}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45AA77CA-FD3E-4F74-8000-7076254DA853}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45AA77CA-FD3E-4F74-8000-7076254DA853}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45AA77CA-FD3E-4F74-8000-7076254DA853}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4998FA27-BC95-4315-BC1B-06B2680ABAAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4998FA27-BC95-4315-BC1B-06B2680ABAAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4998FA27-BC95-4315-BC1B-06B2680ABAAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4998FA27-BC95-4315-BC1B-06B2680ABAAC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

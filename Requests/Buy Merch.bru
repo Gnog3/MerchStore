@@ -1,0 +1,26 @@
+meta {
+  name: Buy Merch
+  type: http
+  seq: 4
+}
+
+post {
+  url: https://localhost:7057/api/buy
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2NvdW50IiwiaXNzIjoibWVyY2hfc3RvcmUiLCJleHAiOjE3NzE5NDg4NDMsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJ1c2VyMSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWVpZGVudGlmaWVyIjoiNjAxNWM0ZWQtYWFkZS00YTI3LThkMDEtNzY2YjVmMDMyNmRiIiwiaWF0IjoxNzcxOTQ1MjQzLCJuYmYiOjE3NzE5NDUyNDN9.QIBO-tWF_MEnEbKmAQPezFCJ0qQgho6NEXZPuCXdups
+}
+
+body:json {
+  {
+    "item": "cupa"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
